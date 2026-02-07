@@ -1,0 +1,25 @@
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+
+# Mac
+.DS_Store
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# User folders (never commit)
+AppData/
+Documents/
+Downloads/
+Pictures/
+Videos/
+Music/
+
+# Shell / Git
+.bash_history
+.gitconfig
+.lesshst
